@@ -1,0 +1,60 @@
+.complaints-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.complaints-table th,
+.complaints-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.complaints-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+.complaints-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.complaints-table tr:hover {
+  background-color: #eaf2f8;
+}
+
+/* Status badges */
+.badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+.badge-pending {
+  background-color: #f39c12; /* orange */
+}
+
+.badge-inprogress {
+  background-color: #3498db; /* blue */
+}
+
+.badge-resolved {
+  background-color: #27ae60; /* green */
+}
+
+/* Priority colors */
+.priority-high {
+  color: #e74c3c; /* red */
+  font-weight: bold;
+}
+
+.priority-medium {
+  color: #f39c12; /* orange */
+}
+
+.priority-low {
+  color: #27ae60; /* green */
+}
